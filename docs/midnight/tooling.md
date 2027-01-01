@@ -1,6 +1,6 @@
 # Midnight developer tooling
 
-As of 2026-12-31.
+As of 2027-01-01.
 
 Use the versions in the official compatibility matrix. The matrix lists the latest tested set. Earlier versions may still run, without a support guarantee.
 
@@ -76,3 +76,7 @@ Sources: [Build a privacy-preserving leaderboard](https://docs.midnight.network/
 mnkit scaffolds a Midnight project: Compact contract, local network, wallet, and tests. See [howto-hello-world.md](howto-hello-world.md).
 
 Source: [Quickstart](https://docs.midnight.network/getting-started/quickstart).
+
+## Community AI tools
+
+- **Compact Lab MCP** (as of 2027-01-01): an MIT-licensed MCP server and CLI for the Compact build loop, with structured compile diagnostics, per-circuit `k`/rows, contract-manifest integrity checks, and cost gates. Listed in the Midnight docs under Community > AI tools as community-maintained and not audited. Sources: [midnight-docs PR #1829](https://github.com/midnightntwrk/midnight-docs/pull/1829), [compact-lab-mcp](https://github.com/Ennyw/compact-lab-mcp).

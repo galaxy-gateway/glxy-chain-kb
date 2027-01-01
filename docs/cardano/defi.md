@@ -1,6 +1,6 @@
 # Cardano DeFi
 
-As of 2026-12-31.
+As of 2027-01-01.
 
 This page lists non-custodial venues only. A non-custodial DEX asks the user's own wallet to sign. The user keeps the keys. This page is not a recommendation to trade.
 
@@ -16,6 +16,10 @@ This page lists non-custodial venues only. A non-custodial DEX asks the user's o
 | DEX aggregators | Examples: DexHunter, and other aggregators that route across Cardano pools | An aggregator still settles through the user's wallet |
 
 Confirm the current app URL and contracts from the project's own docs before connecting a wallet. Do not paste pool identifiers or wallet addresses into this repository.
+
+## Venue status notes
+
+- **Minswap, as of 2027-01-01:** trading was paused on 2026-12-30 after an attack on the farming wallet and restored early on 2026-12-31 (CET). Minswap says pools, LP deposits, and staked MIN were not touched and it was not a smart-contract exploit; only farming and staking rewards were hit. Yield Farming and MIN Staking are paused, and a plan for the snapshotted rewards will follow. Root cause not yet published. Sources: [@MinswapDEX](https://x.com/MinswapDEX/status/2138441468507255197), [Daily on Cardano](https://www.dailyoncardano.com/read/ada-01302-minswap-recovery-epoch-677-dec-31).
 
 ## How a typical Cardano AMM swap works
 

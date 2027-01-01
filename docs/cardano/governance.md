@@ -1,6 +1,6 @@
 # Cardano governance
 
-As of 2026-12-31.
+As of 2027-01-01.
 
 Conway governance is on chain. An action is submitted with a deposit, voted during a window, ratified if the required bodies meet their thresholds, and then enacted.
 
@@ -25,6 +25,10 @@ The action updates the constitution and guardrails for Dijkstra-era parameters. 
 Thresholds reported for this action: 75% DRep approval and 5 of 7 Constitutional Committee votes. As of late December 2026, published tallies were well below both thresholds, with a large share of DRep stake not yet voted. Tallies change until the window closes. Read a live explorer before treating any percentage as current.
 
 Sources: [Cardanoscan](https://cardanoscan.io/govAction/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv), [Decentralised News, 23 December 2026](https://decentralised.news/cardano-dijkstra-constitution-guardrails-vote), [DRepTalk](https://dreptalk.com/c/governance-actions/).
+
+## 2027 treasury Net Change Limit (draft)
+
+As of 2027-01-01, Intersect's refined draft of the 2027 Net Change Limit is 315 million ADA, down from the 520 million first proposed, after DReps shared budget input. It is a draft, not an on-chain action. Feedback is open until 2027-01-09 12:00 UTC. Source: [@IntersectMBO, 31 December 2026](https://x.com/IntersectMBO/status/2138732009891807232).
 
 ## How an agent should follow an action
 

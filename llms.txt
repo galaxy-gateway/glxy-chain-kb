@@ -44,6 +44,7 @@
 
 - [daily/TEMPLATE.md](daily/TEMPLATE.md): Template for a new daily entry
 - [daily/2026/12/2026-12-31.md](daily/2026/12/2026-12-31.md): State of the networks as of 31 December 2026
+- [daily/2027/01/2027-01-01.md](daily/2027/01/2027-01-01.md): Minswap incident status, draft 2027 Net Change Limit, Compact Lab MCP
 
 ## Safety
 
