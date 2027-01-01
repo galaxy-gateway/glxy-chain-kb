@@ -1,0 +1,51 @@
+# glxy-chain-kb
+
+> Public, agent-first knowledge base for Midnight, Cardano, and related chains. Concepts, tooling, networks, endpoints, and how-tos. No secrets.
+
+## Start here
+
+- [AGENTS.md](AGENTS.md): What this repo is, reading order, no-secrets rule, daily commit convention
+- [README.md](README.md): Short human overview
+- [docs/glossary.md](docs/glossary.md): Terms used across Midnight and Cardano
+- [docs/sources.md](docs/sources.md): Official docs, explorers, forums, and public accounts
+
+## Midnight
+
+- [docs/midnight/overview.md](docs/midnight/overview.md): Partner chain, dual state, ZK proofs
+- [docs/midnight/tokenomics.md](docs/midnight/tokenomics.md): NIGHT, DUST generation, cap, and re-registration
+- [docs/midnight/networks.md](docs/midnight/networks.md): Mainnet, Preprod, Preview, ledger 9 status
+- [docs/midnight/tooling.md](docs/midnight/tooling.md): Compact, Midnight.js, indexer, proof server, support matrix
+- [docs/midnight/providers.md](docs/midnight/providers.md): Public RPC, indexer, faucet, and explorer endpoints
+- [docs/midnight/howto-wallet.md](docs/midnight/howto-wallet.md): Set up Lace or 1AM
+- [docs/midnight/howto-faucet.md](docs/midnight/howto-faucet.md): Get tNIGHT from the public faucets
+- [docs/midnight/howto-register-dust.md](docs/midnight/howto-register-dust.md): Register NIGHT so it generates DUST
+- [docs/midnight/howto-hello-world.md](docs/midnight/howto-hello-world.md): Deploy a hello-world contract with mnkit
+- [docs/midnight/howto-leaderboard.md](docs/midnight/howto-leaderboard.md): Official privacy leaderboard tutorial
+- [docs/midnight/ecosystem.md](docs/midnight/ecosystem.md): Abyss Trade, Proof please, CABOL
+
+## Cardano
+
+- [docs/cardano/overview.md](docs/cardano/overview.md): Eras, eUTxO, Ouroboros, staking, DReps
+- [docs/cardano/networks.md](docs/cardano/networks.md): Mainnet, Preprod, Preview, Dijkstra and Leios on Preview
+- [docs/cardano/running-a-node.md](docs/cardano/running-a-node.md): Disk, RAM, Mithril, node versions
+- [docs/cardano/tooling.md](docs/cardano/tooling.md): cardano-cli, db-sync, Ogmios, Kupo, Aiken, Mesh, Lucid
+- [docs/cardano/data-providers.md](docs/cardano/data-providers.md): Blockfrost shutdown and remaining providers
+- [docs/cardano/governance.md](docs/cardano/governance.md): Constitution vote and how governance actions work
+- [docs/cardano/defi.md](docs/cardano/defi.md): Non-custodial Cardano DEXs
+- [docs/cardano/taptools.md](docs/cardano/taptools.md): TapTools wind-down status
+
+## Trading notes
+
+- [docs/trading/night-ada-ratio.md](docs/trading/night-ada-ratio.md): How to compute the NIGHT/ADA ratio from USD quotes
+- [docs/trading/range-and-rebalancing.md](docs/trading/range-and-rebalancing.md): Range, grid, and rebalancing-band concepts
+- [docs/trading/fees-and-slippage.md](docs/trading/fees-and-slippage.md): Fee and slippage structure on Cardano DEXs
+
+## Daily log
+
+- [daily/TEMPLATE.md](daily/TEMPLATE.md): Template for a new daily entry
+- [daily/2026/12/2026-12-31.md](daily/2026/12/2026-12-31.md): State of the networks as of 31 December 2026
+
+## Safety
+
+- [scripts/check-no-secrets.py](scripts/check-no-secrets.py): Fails on addresses, bare 64-hex hashes, and mnemonic-shaped lines
+- [.github/workflows/secret-scan.yml](.github/workflows/secret-scan.yml): Runs gitleaks and the custom check on every push and pull request

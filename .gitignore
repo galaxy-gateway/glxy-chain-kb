@@ -1,0 +1,34 @@
+# Wallet and key material — never commit these
+*.skey
+*.xsk
+*.vkey
+*.skey.*
+*.xsk.*
+recovery_phrase*
+*recovery*phrase*
+keys.json
+.env
+.env.*
+!.env.example
+
+# Local secret stores and wallet dumps
+*.seed
+*.mnemonic
+mnemonic.txt
+seed.txt
+wallet.json
+*.wallet
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
