@@ -33,3 +33,7 @@ The project's own guide says the Midnight product is experimental and not qualif
 Repository: [github.com/zw3rk/cabol](https://github.com/zw3rk/cabol).
 
 Sources: [CABOL repository](https://github.com/zw3rk/cabol), [Midnight Center, 28 December 2026](https://midnightcenter.info/stories/community-project-cabol-brings-13-programming-languages-to-m-6b326e78).
+
+## Key dates
+
+- Midnight 2027 keynote livestream: 29 January 2027, start time not yet announced (as of 2027-01-02). It was first planned for 15 December 2026 and postponed. Sources: [@IOGroup](https://x.com/IOGroup/status/2139015660478820851), [livestream page](https://midnight.network/midnight-2027-livestream).
